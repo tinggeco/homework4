@@ -1,0 +1,6169 @@
+{
+  "metadata": {
+    "title": "花蓮縣避難所地形風險清單",
+    "description": "基於 20m DEM 的複合風險評估結果",
+    "generated_date": "2026-03-19 14:50:37",
+    "target_county": "花蓮縣",
+    "risk_criteria": {
+      "slope_threshold": 30.0,
+      "elevation_low": 50.0,
+      "buffer_high": 500,
+      "risk_levels": {
+        "極高風險": "距河川 < 500m 且 最大坡度 > 30°",
+        "高風險": "距河川 < 500m 或 最大坡度 > 30°",
+        "中風險": "距河川 < 1000m 且 平均高程 < 50m",
+        "低風險": "其餘"
+      }
+    },
+    "statistics": {
+      "total_shelters": 198,
+      "risk_distribution": {
+        "高風險": 73,
+        "低風險": 52,
+        "極高風險": 51,
+        "中風險": 22
+      },
+      "total_capacity": 20561
+    }
+  },
+  "shelters": [
+    {
+      "shelter_id": "1306",
+      "name": "豐南社區活動中心",
+      "county": "花蓮縣",
+      "township": "富里鄉",
+      "address": "豐南7鄰12-3號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 299.46,
+        "max_slope": 41.05,
+        "elevation_std": 13.26,
+        "river_distance": 53.5,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 277505.77888307045,
+        "latitude": 2560143.4173066015,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "黃瓊瑤",
+        "phone": "03-8831820"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1342",
+      "name": "永豐社區活動中心",
+      "county": "花蓮縣",
+      "township": "富里鄉",
+      "address": "永豐10鄰20-1號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 257.46,
+        "max_slope": 32.29,
+        "elevation_std": 22.75,
+        "river_distance": 342.8,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 276261.14500782464,
+        "latitude": 2563286.085502477,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "黃瓊瑤",
+        "phone": "03-8831821"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1350",
+      "name": "富里老人文康中心",
+      "county": "花蓮縣",
+      "township": "富里鄉",
+      "address": "中山路205號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 238.32,
+        "max_slope": 30.53,
+        "elevation_std": 18.28,
+        "river_distance": 294.4,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 275351.8038632076,
+        "latitude": 2563630.7841072325,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "古智雄",
+        "phone": "03-8831048"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1353",
+      "name": "石平社區活動中心",
+      "county": "花蓮縣",
+      "township": "卓溪鄉",
+      "address": "23鄰16-1號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 265.36,
+        "max_slope": 49.3,
+        "elevation_std": 54.85,
+        "river_distance": 201.1,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 274150.7981701222,
+        "latitude": 2564057.671704444,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "林章成",
+        "phone": "03-8881852"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1389",
+      "name": "羅山縱管處",
+      "county": "花蓮縣",
+      "township": "富里鄉",
+      "address": "9鄰東湖39號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 222.57,
+        "max_slope": 30.43,
+        "elevation_std": 11.16,
+        "river_distance": 194.4,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 278414.9445840459,
+        "latitude": 2566689.6566519653,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "徐祥寶",
+        "phone": "03-8821330"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1422",
+      "name": "古風國小",
+      "county": "花蓮縣",
+      "township": "卓溪鄉",
+      "address": "崙天18號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 211.24,
+        "max_slope": 43.37,
+        "elevation_std": 14.61,
+        "river_distance": 344.4,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 277070.58563948737,
+        "latitude": 2568580.7551621683,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "黃印龍",
+        "phone": "03-8846058"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1426",
+      "name": "崙天社區活動中心",
+      "county": "花蓮縣",
+      "township": "卓溪鄉",
+      "address": "1鄰20號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 211.36,
+        "max_slope": 46.45,
+        "elevation_std": 18.55,
+        "river_distance": 461.4,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 277111.3224926542,
+        "latitude": 2568691.566565574,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "林章成",
+        "phone": "03-8881852"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1495",
+      "name": "長良社區活動中心",
+      "county": "花蓮縣",
+      "township": "玉里鎮",
+      "address": "長良143-1號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 168.94,
+        "max_slope": 42.0,
+        "elevation_std": 8.33,
+        "river_distance": 329.8,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 20,
+      "coordinates": {
+        "longitude": 279442.6203889155,
+        "latitude": 2574963.7597931074,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "吳光玉",
+        "phone": "03-8801450"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1500",
+      "name": "清水社區活動中心",
+      "county": "花蓮縣",
+      "township": "卓溪鄉",
+      "address": "1鄰13號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 253.13,
+        "max_slope": 53.46,
+        "elevation_std": 68.69,
+        "river_distance": 195.4,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 277877.2401246508,
+        "latitude": 2575038.2517809747,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "劉筠捷",
+        "phone": "03-8885593"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1501",
+      "name": "吳江社區活動中心",
+      "county": "花蓮縣",
+      "township": "富里鄉",
+      "address": "6鄰吳江65-3號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 168.54,
+        "max_slope": 44.66,
+        "elevation_std": 28.65,
+        "river_distance": 103.8,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 70,
+      "coordinates": {
+        "longitude": 283012.5293120928,
+        "latitude": 2575181.678996982,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "彭家玲",
+        "phone": "03-8861180"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1528",
+      "name": "卓樂社區活動中心",
+      "county": "花蓮縣",
+      "township": "卓溪鄉",
+      "address": "12鄰18號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 231.15,
+        "max_slope": 57.18,
+        "elevation_std": 60.51,
+        "river_distance": 406.4,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 277648.4368213559,
+        "latitude": 2577042.184860856,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "劉筠捷",
+        "phone": "03-8885593"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1555",
+      "name": "樂合社區活動中心",
+      "county": "花蓮縣",
+      "township": "玉里鎮",
+      "address": "樂合65-5號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 188.47,
+        "max_slope": 62.64,
+        "elevation_std": 52.27,
+        "river_distance": 205.6,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 35,
+      "coordinates": {
+        "longitude": 285283.41587970103,
+        "latitude": 2579572.17767045,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "陳阿洲",
+        "phone": "03-8887126"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1559",
+      "name": "源城社區活動中心",
+      "county": "花蓮縣",
+      "township": "玉里鎮",
+      "address": "水源57-1號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 175.62,
+        "max_slope": 42.56,
+        "elevation_std": 22.88,
+        "river_distance": 27.8,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 35,
+      "coordinates": {
+        "longitude": 280721.2810330754,
+        "latitude": 2579960.666967772,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "徐永成",
+        "phone": "03-8889333"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1589",
+      "name": "東豐社區活動中心",
+      "county": "花蓮縣",
+      "township": "玉里鎮",
+      "address": "東豐石岡32之1號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 138.45,
+        "max_slope": 31.46,
+        "elevation_std": 27.04,
+        "river_distance": 487.3,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 25,
+      "coordinates": {
+        "longitude": 284756.47147926094,
+        "latitude": 2581852.164964978,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "黎煥發",
+        "phone": "03-8883720"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1601",
+      "name": "卓溪多功能活動中心",
+      "county": "花蓮縣",
+      "township": "卓溪鄉",
+      "address": "7鄰73號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 190.66,
+        "max_slope": 46.31,
+        "elevation_std": 35.44,
+        "river_distance": 213.0,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 281063.45893644233,
+        "latitude": 2582596.973889334,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "施慧玉",
+        "phone": "03-8980525"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1662",
+      "name": "觀音社區活動中心",
+      "county": "花蓮縣",
+      "township": "玉里鎮",
+      "address": "觀音9-1號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 109.42,
+        "max_slope": 52.93,
+        "elevation_std": 24.47,
+        "river_distance": 295.2,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 0,
+      "coordinates": {
+        "longitude": 286520.330666637,
+        "latitude": 2588080.0181540754,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "李貴福",
+        "phone": "8851223"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1672",
+      "name": "太平國小",
+      "county": "花蓮縣",
+      "township": "卓溪鄉",
+      "address": "1鄰2號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 170.18,
+        "max_slope": 49.49,
+        "elevation_std": 58.8,
+        "river_distance": 416.5,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 282756.2205599075,
+        "latitude": 2589278.2472599335,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "林進明",
+        "phone": "03-8888713"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1673",
+      "name": "太平社區活動中心",
+      "county": "花蓮縣",
+      "township": "卓溪鄉",
+      "address": "6鄰79-1號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 129.67,
+        "max_slope": 50.25,
+        "elevation_std": 19.69,
+        "river_distance": 147.9,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 282357.3567144898,
+        "latitude": 2589399.1807223,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "潘佳屏",
+        "phone": "03-8841364"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1706",
+      "name": "松浦社區活動中心",
+      "county": "花蓮縣",
+      "township": "玉里鎮",
+      "address": "松浦214-3號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 96.41,
+        "max_slope": 44.36,
+        "elevation_std": 18.24,
+        "river_distance": 145.4,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 0,
+      "coordinates": {
+        "longitude": 288186.80739425856,
+        "latitude": 2591871.584462742,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "林誠觀",
+        "phone": "03-8851650"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1711",
+      "name": "三民社區活動中心",
+      "county": "花蓮縣",
+      "township": "玉里鎮",
+      "address": "三民131-2號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 97.07,
+        "max_slope": 44.01,
+        "elevation_std": 14.09,
+        "river_distance": 147.1,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 25,
+      "coordinates": {
+        "longitude": 285743.79407397145,
+        "latitude": 2592175.5263855937,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "彭新發",
+        "phone": "03-8841164"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1718",
+      "name": "古楓社區活動中心",
+      "county": "花蓮縣",
+      "township": "卓溪鄉",
+      "address": "12鄰4號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 208.25,
+        "max_slope": 47.45,
+        "elevation_std": 46.62,
+        "river_distance": 268.9,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 283923.84125764057,
+        "latitude": 2592636.3321968913,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "林章成",
+        "phone": "03-8881852"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1719",
+      "name": "立山社區活動中心",
+      "county": "花蓮縣",
+      "township": "卓溪鄉",
+      "address": "6鄰58號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 208.25,
+        "max_slope": 47.45,
+        "elevation_std": 46.62,
+        "river_distance": 268.9,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 283923.84125764057,
+        "latitude": 2592636.3321968913,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "高雅芯",
+        "phone": "03-8841572"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1778",
+      "name": "靜浦國小大禮堂",
+      "county": "花蓮縣",
+      "township": "豐濱鄉",
+      "address": "64號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 18.6,
+        "max_slope": 54.61,
+        "elevation_std": 16.17,
+        "river_distance": 201.2,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 0,
+      "coordinates": {
+        "longitude": 300610.73035367875,
+        "latitude": 2595474.982674871,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災",
+      "manager": {
+        "name": "李楊元",
+        "phone": "03-8781021"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1796",
+      "name": "德武里原住民多功能活動中心",
+      "county": "花蓮縣",
+      "township": "玉里鎮",
+      "address": "5鄰能雅79號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 147.05,
+        "max_slope": 43.67,
+        "elevation_std": 30.71,
+        "river_distance": 333.4,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 291618.7234219533,
+        "latitude": 2596044.7861019676,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "余榮富",
+        "phone": "03-8873161"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1883",
+      "name": "奇美社區活動中心",
+      "county": "花蓮縣",
+      "township": "瑞穗鄉",
+      "address": "2鄰40號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 63.72,
+        "max_slope": 66.63,
+        "elevation_std": 32.61,
+        "river_distance": 188.4,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 20,
+      "coordinates": {
+        "longitude": 295624.1517318791,
+        "latitude": 2599079.9597866456,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "蔣國雄",
+        "phone": "03-8991001"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1901",
+      "name": "瑞祥社區活動中心",
+      "county": "花蓮縣",
+      "township": "瑞穗鄉",
+      "address": "4鄰祥北路二段127號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 147.12,
+        "max_slope": 44.25,
+        "elevation_std": 27.79,
+        "river_distance": 106.0,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 30,
+      "coordinates": {
+        "longitude": 286644.75834634044,
+        "latitude": 2599674.952930818,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "黃崧庭",
+        "phone": "03-8876570"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1923",
+      "name": "鶴岡社區活動中心",
+      "county": "花蓮縣",
+      "township": "瑞穗鄉",
+      "address": "14鄰85之6號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 91.02,
+        "max_slope": 33.57,
+        "elevation_std": 10.53,
+        "river_distance": 471.8,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 30,
+      "coordinates": {
+        "longitude": 289940.65267850796,
+        "latitude": 2600779.9052905478,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "余新德",
+        "phone": "03-8873392"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2047",
+      "name": "八里灣基督長老教會",
+      "county": "花蓮縣",
+      "township": "豐濱鄉",
+      "address": "16鄰豐里49之1號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 108.43,
+        "max_slope": 54.41,
+        "elevation_std": 34.36,
+        "river_distance": 131.8,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 0,
+      "coordinates": {
+        "longitude": 299600.2361294331,
+        "latitude": 2607276.869381559,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災",
+      "manager": {
+        "name": "吳德助",
+        "phone": "03-8791653"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2069",
+      "name": "馬遠社區活動中心",
+      "county": "花蓮縣",
+      "township": "瑞穗鄉",
+      "address": "1鄰5號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 190.11,
+        "max_slope": 39.04,
+        "elevation_std": 25.48,
+        "river_distance": 128.0,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 120,
+      "coordinates": {
+        "longitude": 287006.4934511435,
+        "latitude": 2608210.4723571897,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "溫秀瑛",
+        "phone": "03-8811184"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2070",
+      "name": "馬遠國民小學",
+      "county": "花蓮縣",
+      "township": "瑞穗鄉",
+      "address": "2鄰馬遠39號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 197.89,
+        "max_slope": 39.04,
+        "elevation_std": 34.85,
+        "river_distance": 190.9,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 200,
+      "coordinates": {
+        "longitude": 286943.3089360346,
+        "latitude": 2608210.866290246,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "溫秀瑛",
+        "phone": "03-8811184"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2122",
+      "name": "花東山琉璃禪寺",
+      "county": "花蓮縣",
+      "township": "光復鄉",
+      "address": "建國路一段 26之2號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 251.59,
+        "max_slope": 38.63,
+        "elevation_std": 31.7,
+        "river_distance": 466.9,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 292475.2200848478,
+        "latitude": 2610698.585957413,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "簡進發",
+        "phone": "03-8731340"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2130",
+      "name": "豐濱國中禮堂",
+      "county": "花蓮縣",
+      "township": "豐濱鄉",
+      "address": "光豐路26號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 36.28,
+        "max_slope": 57.26,
+        "elevation_std": 34.91,
+        "river_distance": 135.1,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 0,
+      "coordinates": {
+        "longitude": 303251.58573936316,
+        "latitude": 2610955.3925612294,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "劉文彥",
+        "phone": "03-8791159"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2180",
+      "name": "大興活動中心",
+      "county": "花蓮縣",
+      "township": "光復鄉",
+      "address": "民權街37號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 162.03,
+        "max_slope": 33.84,
+        "elevation_std": 12.84,
+        "river_distance": 286.9,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 290219.4275554622,
+        "latitude": 2614523.9518644437,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "劉建榮",
+        "phone": "03-8702216"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2202",
+      "name": "砂荖活動中心",
+      "county": "花蓮縣",
+      "township": "光復鄉",
+      "address": "建國路二段39號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 133.32,
+        "max_slope": 32.32,
+        "elevation_std": 10.74,
+        "river_distance": 440.2,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 296032.2666470357,
+        "latitude": 2615438.1811606777,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "吳福鍵",
+        "phone": "03-8702206"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2277",
+      "name": "東富國小",
+      "county": "花蓮縣",
+      "township": "光復鄉",
+      "address": "東富路60號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 118.3,
+        "max_slope": 35.91,
+        "elevation_std": 25.34,
+        "river_distance": 271.9,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 299209.65497167263,
+        "latitude": 2620166.3521283255,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "鄭金寶",
+        "phone": "03-8701292"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2333",
+      "name": "磯崎村辦公處活動中心",
+      "county": "花蓮縣",
+      "township": "豐濱鄉",
+      "address": "71號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 83.96,
+        "max_slope": 63.65,
+        "elevation_std": 44.05,
+        "river_distance": 90.0,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 0,
+      "coordinates": {
+        "longitude": 305257.8102029216,
+        "latitude": 2622846.0159003804,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "李貴良",
+        "phone": "03-8711029"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2357",
+      "name": "森榮里辦公處",
+      "county": "花蓮縣",
+      "township": "鳳林鎮",
+      "address": "林森路113-1號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 210.27,
+        "max_slope": 61.39,
+        "elevation_std": 59.58,
+        "river_distance": 101.7,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 30,
+      "coordinates": {
+        "longitude": 290499.6797959527,
+        "latitude": 2623805.1716799494,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災",
+      "manager": {
+        "name": "董經碩",
+        "phone": "03-8751926"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2506",
+      "name": "水璉活動中心",
+      "county": "花蓮縣",
+      "township": "壽豐鄉",
+      "address": "水璉二街21號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 126.91,
+        "max_slope": 43.37,
+        "elevation_std": 47.97,
+        "river_distance": 348.3,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 41,
+      "coordinates": {
+        "longitude": 305767.0884772712,
+        "latitude": 2630954.7554167504,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "黃文達",
+        "phone": "03-8601055"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2629",
+      "name": "樹湖活動中心",
+      "county": "花蓮縣",
+      "township": "壽豐鄉",
+      "address": "大樹腳59號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 152.68,
+        "max_slope": 40.16,
+        "elevation_std": 53.56,
+        "river_distance": 41.6,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 38,
+      "coordinates": {
+        "longitude": 297796.098682604,
+        "latitude": 2637460.3914034083,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "黃素珠",
+        "phone": "03-8652810"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2688",
+      "name": "月眉國小",
+      "county": "花蓮縣",
+      "township": "壽豐鄉",
+      "address": "月眉路3段24號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 48.37,
+        "max_slope": 33.33,
+        "elevation_std": 11.95,
+        "river_distance": 113.0,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 306665.6051548732,
+        "latitude": 2640512.302322019,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "劉康盛",
+        "phone": "03-8631011"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2689",
+      "name": "月眉國小-米棧分校",
+      "county": "花蓮縣",
+      "township": "壽豐鄉",
+      "address": "米棧路一段53號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 47.86,
+        "max_slope": 33.33,
+        "elevation_std": 11.56,
+        "river_distance": 125.8,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 45,
+      "coordinates": {
+        "longitude": 306667.17684902204,
+        "latitude": 2640527.0383128384,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "鍾萬仁",
+        "phone": "03-8741270"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2697",
+      "name": "壽豐鄉公所",
+      "county": "花蓮縣",
+      "township": "壽豐鄉",
+      "address": "壽山路26號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 34.94,
+        "max_slope": 32.05,
+        "elevation_std": 2.83,
+        "river_distance": 190.0,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 301848.8500125954,
+        "latitude": 2640763.633800793,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "李昌貴",
+        "phone": "03-8654110"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2698",
+      "name": "文化中心",
+      "county": "花蓮縣",
+      "township": "壽豐鄉",
+      "address": "公園路30號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 34.94,
+        "max_slope": 32.05,
+        "elevation_std": 2.83,
+        "river_distance": 190.0,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 301848.8500125954,
+        "latitude": 2640763.633800793,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "陳自強",
+        "phone": "03-8652131-122"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2722",
+      "name": "光榮活動中心",
+      "county": "花蓮縣",
+      "township": "壽豐鄉",
+      "address": "光榮1街26之1號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 44.33,
+        "max_slope": 32.66,
+        "elevation_std": 7.44,
+        "river_distance": 288.3,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 39,
+      "coordinates": {
+        "longitude": 302373.90217500215,
+        "latitude": 2642017.0045123184,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "沈佩儀",
+        "phone": "03-8652806"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2727",
+      "name": "平和活動中心",
+      "county": "花蓮縣",
+      "township": "壽豐鄉",
+      "address": "平和路32號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 45.58,
+        "max_slope": 38.67,
+        "elevation_std": 7.08,
+        "river_distance": 257.8,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 49,
+      "coordinates": {
+        "longitude": 302923.00959655177,
+        "latitude": 2642240.5105561838,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "陳美珠",
+        "phone": "03-8661801"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2848",
+      "name": "池南活動中心",
+      "county": "花蓮縣",
+      "township": "壽豐鄉",
+      "address": "池南路2段17號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 165.81,
+        "max_slope": 45.41,
+        "elevation_std": 43.28,
+        "river_distance": 97.7,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 53,
+      "coordinates": {
+        "longitude": 301513.5956254703,
+        "latitude": 2646222.405616564,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "沈佩儀",
+        "phone": "03-8641008"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2903",
+      "name": "文蘭活動中心",
+      "county": "花蓮縣",
+      "township": "秀林鄉",
+      "address": "6鄰79號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 146.49,
+        "max_slope": 53.1,
+        "elevation_std": 40.07,
+        "river_distance": 229.4,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 301583.83422271855,
+        "latitude": 2649345.822536975,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "杜明輝",
+        "phone": "955079056"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2950",
+      "name": "銅門收容所",
+      "county": "花蓮縣",
+      "township": "秀林鄉",
+      "address": "9鄰53號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 179.41,
+        "max_slope": 65.69,
+        "elevation_std": 50.6,
+        "river_distance": 190.7,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 70,
+      "coordinates": {
+        "longitude": 300315.06295355764,
+        "latitude": 2651235.1593152615,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "何文忠",
+        "phone": "03-8641057"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3055",
+      "name": "中華國小",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "國盛二街22號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 9.72,
+        "max_slope": 31.59,
+        "elevation_std": 5.46,
+        "river_distance": 125.9,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 189,
+      "coordinates": {
+        "longitude": 311761.74687167053,
+        "latitude": 2654270.1764648557,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "鍾吳南",
+        "phone": "03-8324308"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3096",
+      "name": "水源收容所",
+      "county": "花蓮縣",
+      "township": "秀林鄉",
+      "address": "107號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 97.91,
+        "max_slope": 38.97,
+        "elevation_std": 34.13,
+        "river_distance": 306.6,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 60,
+      "coordinates": {
+        "longitude": 306363.78277644544,
+        "latitude": 2655554.816426962,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "胡智偉",
+        "phone": "03-8567603"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3437",
+      "name": "富世活動中心",
+      "county": "花蓮縣",
+      "township": "秀林鄉",
+      "address": "97號",
+      "risk_level": "極高風險",
+      "terrain_metrics": {
+        "mean_elevation": 87.58,
+        "max_slope": 70.43,
+        "elevation_std": 52.45,
+        "river_distance": 300.9,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 313791.1560261814,
+        "latitude": 2671479.2860324727,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "伊虹‧比岱",
+        "phone": "03-8611829"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "46",
+      "name": "和平國小",
+      "county": "花蓮縣",
+      "township": "秀林鄉",
+      "address": "和平112號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 27.5,
+        "max_slope": 45.47,
+        "elevation_std": 17.99,
+        "river_distance": 865.7,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 250,
+      "coordinates": {
+        "longitude": 326011.1106517919,
+        "latitude": 2689346.507640283,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "蔡金郎",
+        "phone": "03-868113"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1332",
+      "name": "玉寶宮",
+      "county": "花蓮縣",
+      "township": "富里鄉",
+      "address": "富南村4鄰42-1號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 240.63,
+        "max_slope": 29.89,
+        "elevation_std": 7.84,
+        "river_distance": 277.2,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 20,
+      "coordinates": {
+        "longitude": 274563.44670147065,
+        "latitude": 2562153.6819431,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "鄧仲量",
+        "phone": "03-8831822"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1355",
+      "name": "富里鄉公所2樓",
+      "county": "花蓮縣",
+      "township": "富里鄉",
+      "address": "中山路376號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 246.18,
+        "max_slope": 32.62,
+        "elevation_std": 28.57,
+        "river_distance": 724.9,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 275624.82774788066,
+        "latitude": 2564181.9434700813,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "陳伯昇",
+        "phone": "03-8831111"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1379",
+      "name": "石牌社區活動中心",
+      "county": "花蓮縣",
+      "township": "富里鄉",
+      "address": "8鄰富北34-2號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 217.74,
+        "max_slope": 27.67,
+        "elevation_std": 12.67,
+        "river_distance": 158.0,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 30,
+      "coordinates": {
+        "longitude": 277055.4301602519,
+        "latitude": 2565657.270588333,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "王貞予",
+        "phone": "03-8831323"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1386",
+      "name": "明里社區活動中心",
+      "county": "花蓮縣",
+      "township": "富里鄉",
+      "address": "3鄰明里37號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 222.76,
+        "max_slope": 45.13,
+        "elevation_std": 21.38,
+        "river_distance": 823.2,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 275815.44751660543,
+        "latitude": 2566430.2268911717,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "徐祥寶",
+        "phone": "03-8846057"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1645",
+      "name": "大禹社區活動中心",
+      "county": "花蓮縣",
+      "township": "玉里鎮",
+      "address": "大禹226號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 103.74,
+        "max_slope": 34.26,
+        "elevation_std": 3.43,
+        "river_distance": 1016.6,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 40,
+      "coordinates": {
+        "longitude": 283621.172458223,
+        "latitude": 2586456.3170071105,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "張添富",
+        "phone": "03-8886293"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1726",
+      "name": "崙山國小",
+      "county": "花蓮縣",
+      "township": "卓溪鄉",
+      "address": "1鄰12號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 162.85,
+        "max_slope": 45.81,
+        "elevation_std": 31.12,
+        "river_distance": 1082.7,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 285179.92736320186,
+        "latitude": 2592949.3557446566,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "莊凱杰",
+        "phone": "03-8841350"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1727",
+      "name": "崙山社區活動中心",
+      "county": "花蓮縣",
+      "township": "卓溪鄉",
+      "address": "1鄰11-1號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 168.5,
+        "max_slope": 45.81,
+        "elevation_std": 30.46,
+        "river_distance": 1128.8,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 285128.7850155104,
+        "latitude": 2592971.381811067,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "土石流",
+      "manager": {
+        "name": "施鎮村",
+        "phone": "03-8841362"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1757",
+      "name": "春日社區活動中心",
+      "county": "花蓮縣",
+      "township": "玉里鎮",
+      "address": "75-1號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 93.23,
+        "max_slope": 15.35,
+        "elevation_std": 4.72,
+        "river_distance": 239.6,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 35,
+      "coordinates": {
+        "longitude": 290529.26498876244,
+        "latitude": 2594723.910683724,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "陳青廉",
+        "phone": "03-8875453"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1771",
+      "name": "舞鶴社區活動中心",
+      "county": "花蓮縣",
+      "township": "瑞穗鄉",
+      "address": "14鄰中正南路二段278號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 229.88,
+        "max_slope": 49.8,
+        "elevation_std": 6.97,
+        "river_distance": 1262.9,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 286124.45349233074,
+        "latitude": 2595288.2869880553,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "楊明林",
+        "phone": "03-8871755"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1829",
+      "name": "港口活動中心",
+      "county": "花蓮縣",
+      "township": "豐濱鄉",
+      "address": "7鄰118號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 35.58,
+        "max_slope": 49.48,
+        "elevation_std": 25.98,
+        "river_distance": 791.1,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 0,
+      "coordinates": {
+        "longitude": 301514.935988238,
+        "latitude": 2596917.793065065,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "蕭清秀",
+        "phone": "03-8791450"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1868",
+      "name": "瑞穗青蓮寺",
+      "county": "花蓮縣",
+      "township": "瑞穗鄉",
+      "address": "仁愛路109號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 82.03,
+        "max_slope": 19.35,
+        "elevation_std": 3.13,
+        "river_distance": 157.1,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 289874.8219615798,
+        "latitude": 2598697.7658983525,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "張雲艽",
+        "phone": "03-8875438"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1870",
+      "name": "花蓮縣鶴岡國民小學",
+      "county": "花蓮縣",
+      "township": "瑞穗鄉",
+      "address": "167 號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 82.41,
+        "max_slope": 10.43,
+        "elevation_std": 3.16,
+        "river_distance": 137.8,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 289833.84598867106,
+        "latitude": 2598741.9516362557,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災",
+      "manager": {
+        "name": "蔡伍原",
+        "phone": "03-8872740"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1874",
+      "name": "瑞良社區活動中心",
+      "county": "花蓮縣",
+      "township": "瑞穗鄉",
+      "address": "4鄰信義路3號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 77.27,
+        "max_slope": 28.98,
+        "elevation_std": 5.14,
+        "river_distance": 305.2,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 30,
+      "coordinates": {
+        "longitude": 290242.0687373084,
+        "latitude": 2598864.8816854246,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "黃義雄",
+        "phone": "03-8872559"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1878",
+      "name": "花蓮縣瑞穗鄉瑞美國民小學",
+      "county": "花蓮縣",
+      "township": "瑞穗鄉",
+      "address": "中山路二段389號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 79.21,
+        "max_slope": 10.67,
+        "elevation_std": 4.63,
+        "river_distance": 91.5,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 289996.7255470237,
+        "latitude": 2598941.7309236997,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "簡三其",
+        "phone": "03-8872014"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1880",
+      "name": "瑞美社區活動中心",
+      "county": "花蓮縣",
+      "township": "瑞穗鄉",
+      "address": "13鄰中山路二段387號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 78.97,
+        "max_slope": 10.08,
+        "elevation_std": 4.75,
+        "river_distance": 136.9,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 30,
+      "coordinates": {
+        "longitude": 289955.68958223535,
+        "latitude": 2599008.0646618977,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "蘇院林",
+        "phone": "03-8871611"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1891",
+      "name": "紅葉社區活動中心",
+      "county": "花蓮縣",
+      "township": "萬榮鄉",
+      "address": "1鄰9號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 206.01,
+        "max_slope": 45.97,
+        "elevation_std": 47.56,
+        "river_distance": 535.5,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 285195.6482051058,
+        "latitude": 2599184.141320586,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "胡春花",
+        "phone": "03-8871426"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1913",
+      "name": "豐裡活動中心",
+      "county": "花蓮縣",
+      "township": "卓溪鄉",
+      "address": "中山路257號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 843.46,
+        "max_slope": 52.54,
+        "elevation_std": 96.03,
+        "river_distance": 1611.6,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 42,
+      "coordinates": {
+        "longitude": 280853.02750800713,
+        "latitude": 2600060.3030322096,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "曾振倫",
+        "phone": "03-8652802"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1957",
+      "name": "瑞北社區活動中心",
+      "county": "花蓮縣",
+      "township": "瑞穗鄉",
+      "address": "4鄰祥北路一段54之1號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 99.43,
+        "max_slope": 15.1,
+        "elevation_std": 4.3,
+        "river_distance": 353.9,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 30,
+      "coordinates": {
+        "longitude": 288444.6923102805,
+        "latitude": 2602658.533045999,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "李孔忠",
+        "phone": "03-8871754"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2117",
+      "name": "光復自強外役監獄",
+      "county": "花蓮縣",
+      "township": "光復鄉",
+      "address": "建國路一段1號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 230.59,
+        "max_slope": 47.91,
+        "elevation_std": 31.64,
+        "river_distance": 841.8,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 300,
+      "coordinates": {
+        "longitude": 292097.9957521698,
+        "latitude": 2610564.600694432,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "陳萬來",
+        "phone": "03-8703914#310"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2177",
+      "name": "大興國小",
+      "county": "花蓮縣",
+      "township": "光復鄉",
+      "address": "民權街17號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 151.0,
+        "max_slope": 8.84,
+        "elevation_std": 4.21,
+        "river_distance": 442.1,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 300,
+      "coordinates": {
+        "longitude": 290628.0067362946,
+        "latitude": 2614358.967687572,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "陳吉文",
+        "phone": "03-8702987"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2182",
+      "name": "東興部落原住民多功能活動中心",
+      "county": "花蓮縣",
+      "township": "豐濱鄉",
+      "address": "9鄰東興18-1號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 55.47,
+        "max_slope": 57.99,
+        "elevation_std": 42.41,
+        "river_distance": 2141.8,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 0,
+      "coordinates": {
+        "longitude": 304156.15155311406,
+        "latitude": 2614713.0231016856,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "海嘯",
+      "manager": {
+        "name": "石蓮花",
+        "phone": "03-8711158"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2219",
+      "name": "新社國小二樓綜合教室",
+      "county": "花蓮縣",
+      "township": "豐濱鄉",
+      "address": "150號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 58.17,
+        "max_slope": 47.8,
+        "elevation_std": 44.5,
+        "river_distance": 665.1,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 200,
+      "coordinates": {
+        "longitude": 304618.51433384465,
+        "latitude": 2616575.2953707017,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "許傳方",
+        "phone": "03-8711138"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2220",
+      "name": "光復鄉立托兒所",
+      "county": "花蓮縣",
+      "township": "光復鄉",
+      "address": "中山路一段216巷8號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 123.08,
+        "max_slope": 10.5,
+        "elevation_std": 1.69,
+        "river_distance": 335.5,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 292682.5985145302,
+        "latitude": 2616557.5870179706,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "羅彩和",
+        "phone": "03-8705165"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2227",
+      "name": "西南活動中心",
+      "county": "花蓮縣",
+      "township": "光復鄉",
+      "address": "中正路二段72巷14號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 112.3,
+        "max_slope": 14.22,
+        "elevation_std": 2.05,
+        "river_distance": 364.5,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 295842.8751664441,
+        "latitude": 2617264.8857212877,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "劉貴滿",
+        "phone": "03-8702923"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2232",
+      "name": "太巴塱國小",
+      "county": "花蓮縣",
+      "township": "光復鄉",
+      "address": "中正路二段23號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 110.88,
+        "max_slope": 14.22,
+        "elevation_std": 2.01,
+        "river_distance": 172.0,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 295740.27340131765,
+        "latitude": 2617452.830757225,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "林萬男",
+        "phone": "03-8701134#10"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2236",
+      "name": "大同活動中心",
+      "county": "花蓮縣",
+      "township": "光復鄉",
+      "address": "中正路一段370號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 114.48,
+        "max_slope": 12.35,
+        "elevation_std": 1.78,
+        "river_distance": 171.7,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 293964.2454034604,
+        "latitude": 2617801.7463959455,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "吳張義",
+        "phone": "03-8701180"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2244",
+      "name": "光復鄉公所",
+      "county": "花蓮縣",
+      "township": "光復鄉",
+      "address": "中華路257號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 126.66,
+        "max_slope": 41.27,
+        "elevation_std": 15.1,
+        "river_distance": 737.0,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 293176.7920189968,
+        "latitude": 2618474.937037626,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "黃微鈞",
+        "phone": "03-8702206#239"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2247",
+      "name": "光復國中",
+      "county": "花蓮縣",
+      "township": "光復鄉",
+      "address": "林森路200號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 124.95,
+        "max_slope": 37.05,
+        "elevation_std": 9.27,
+        "river_distance": 800.3,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 293329.4320030704,
+        "latitude": 2618597.210578233,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "葉淑貞",
+        "phone": "03-8701027"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2293",
+      "name": "馬太鞍社區活動中心",
+      "county": "花蓮縣",
+      "township": "萬榮鄉",
+      "address": "5鄰75號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 225.41,
+        "max_slope": 31.4,
+        "elevation_std": 55.92,
+        "river_distance": 681.8,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 80,
+      "coordinates": {
+        "longitude": 290975.45916458644,
+        "latitude": 2621414.399794171,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "許花麗",
+        "phone": "03-8751114"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2323",
+      "name": "明利社區活動中心",
+      "county": "花蓮縣",
+      "township": "萬榮鄉",
+      "address": "2鄰34-8號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 170.12,
+        "max_slope": 42.17,
+        "elevation_std": 44.74,
+        "river_distance": 1650.8,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 292051.07712175034,
+        "latitude": 2622395.798739806,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "許花麗",
+        "phone": "03-8751114"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2338",
+      "name": "萬榮鄉立幼兒園",
+      "county": "花蓮縣",
+      "township": "萬榮鄉",
+      "address": "1鄰13-3號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 146.6,
+        "max_slope": 57.65,
+        "elevation_std": 9.95,
+        "river_distance": 1190.8,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 292297.59022954106,
+        "latitude": 2622942.7126711207,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "許花麗",
+        "phone": "03-8751114"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2350",
+      "name": "萬榮社區活動中心",
+      "county": "花蓮縣",
+      "township": "萬榮鄉",
+      "address": "1鄰8號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 188.31,
+        "max_slope": 51.6,
+        "elevation_std": 54.36,
+        "river_distance": 769.3,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 291817.9769208755,
+        "latitude": 2623453.634668064,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "陳如花",
+        "phone": "03-8751497"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2420",
+      "name": "鳳義社區活動中心",
+      "county": "花蓮縣",
+      "township": "鳳林鎮",
+      "address": "鳳林鎮水源路56-2號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 106.19,
+        "max_slope": 8.79,
+        "elevation_std": 3.15,
+        "river_distance": 50.1,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 294781.6087536604,
+        "latitude": 2627306.2601895286,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "土石流",
+      "manager": {
+        "name": "傅金棟",
+        "phone": "03-8763004"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2534",
+      "name": "米棧活動中心",
+      "county": "花蓮縣",
+      "township": "壽豐鄉",
+      "address": "米棧路二段21號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 146.83,
+        "max_slope": 51.88,
+        "elevation_std": 76.21,
+        "river_distance": 533.6,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 34,
+      "coordinates": {
+        "longitude": 303427.74548216467,
+        "latitude": 2632429.9680689676,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "黃明輝",
+        "phone": "03-8741367"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2598",
+      "name": "溪口活動中心",
+      "county": "花蓮縣",
+      "township": "壽豐鄉",
+      "address": "溪口路103巷2號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 112.19,
+        "max_slope": 45.41,
+        "elevation_std": 12.2,
+        "river_distance": 796.1,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 298231.78536111664,
+        "latitude": 2635113.9720287193,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "黃素珠",
+        "phone": "03-8652809"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2660",
+      "name": "西林社區活動中心",
+      "county": "花蓮縣",
+      "township": "萬榮鄉",
+      "address": "8鄰134號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 1150.63,
+        "max_slope": 76.23,
+        "elevation_std": 224.64,
+        "river_distance": 2045.5,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 284909.63392717805,
+        "latitude": 2639039.063120372,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "郭瑪利",
+        "phone": "03-8771524"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2668",
+      "name": "西林天主堂",
+      "county": "花蓮縣",
+      "township": "萬榮鄉",
+      "address": "7鄰103號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 924.82,
+        "max_slope": 79.4,
+        "elevation_std": 220.98,
+        "river_distance": 537.3,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 286596.0310976193,
+        "latitude": 2639299.28919222,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "郭瑪利",
+        "phone": "03-8771524"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2691",
+      "name": "壽豐活動中心",
+      "county": "花蓮縣",
+      "township": "壽豐鄉",
+      "address": "壽豐路1段97號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 34.76,
+        "max_slope": 25.23,
+        "elevation_std": 1.78,
+        "river_distance": 147.5,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 13,
+      "coordinates": {
+        "longitude": 301930.8452708387,
+        "latitude": 2640619.9542957125,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "劉鳳珠",
+        "phone": "03-8652805"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2693",
+      "name": "共和活動中心",
+      "county": "花蓮縣",
+      "township": "壽豐鄉",
+      "address": "農墾2街38號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 30.6,
+        "max_slope": 12.66,
+        "elevation_std": 1.75,
+        "river_distance": 425.9,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 31,
+      "coordinates": {
+        "longitude": 304059.3664325277,
+        "latitude": 2640649.926712356,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "劉鳳珠",
+        "phone": "03-8652804"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2701",
+      "name": "鹽寮活動中心",
+      "county": "花蓮縣",
+      "township": "壽豐鄉",
+      "address": "鹽寮165號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 64.3,
+        "max_slope": 49.5,
+        "elevation_std": 58.81,
+        "river_distance": 869.7,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 15,
+      "coordinates": {
+        "longitude": 310932.0744908913,
+        "latitude": 2640908.246113369,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "黃文達",
+        "phone": "03-8671123"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2953",
+      "name": "東昌活動中心",
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "address": "東海六街74號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 12.79,
+        "max_slope": 11.09,
+        "elevation_std": 2.39,
+        "river_distance": 182.3,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 47,
+      "coordinates": {
+        "longitude": 310583.505101579,
+        "latitude": 2651363.4246426006,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "魏錦添",
+        "phone": "8528607"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2961",
+      "name": "仁里活動中心",
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "address": "仁里五街1號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 15.26,
+        "max_slope": 11.91,
+        "elevation_std": 2.33,
+        "river_distance": 159.5,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 90,
+      "coordinates": {
+        "longitude": 310297.33342560515,
+        "latitude": 2651650.176526008,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災",
+      "manager": {
+        "name": "楊昇達",
+        "phone": "8514057"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2964",
+      "name": "主農社區活動中心",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "中順街77號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 11.79,
+        "max_slope": 11.09,
+        "elevation_std": 2.09,
+        "river_distance": 159.6,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 310734.7575056046,
+        "latitude": 2651696.321916432,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "劉冠宏",
+        "phone": "03-8350088"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2974",
+      "name": "中原國小文中三國中預定地",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "中原路531號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 12.5,
+        "max_slope": 11.27,
+        "elevation_std": 1.9,
+        "river_distance": 377.3,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 85,
+      "coordinates": {
+        "longitude": 310692.6444747213,
+        "latitude": 2652028.4020009553,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "陳雅琪",
+        "phone": "03-8333547"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2989",
+      "name": "勝安活動中心",
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "address": "慈惠一街30號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 19.82,
+        "max_slope": 9.94,
+        "elevation_std": 1.96,
+        "river_distance": 26.7,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 38,
+      "coordinates": {
+        "longitude": 309724.1945355974,
+        "latitude": 2652423.0482181767,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "陳昌周",
+        "phone": "8522377"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2990",
+      "name": "宜昌活動中心",
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "address": "吉祥六街52巷9號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 22.58,
+        "max_slope": 11.53,
+        "elevation_std": 2.03,
+        "river_distance": 88.4,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 49,
+      "coordinates": {
+        "longitude": 309347.57423530205,
+        "latitude": 2652443.636001287,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "震災,土石流,海嘯",
+      "manager": {
+        "name": "范來新",
+        "phone": "8535389"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2996",
+      "name": "勝安宮",
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "address": "慈惠三街118號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 20.58,
+        "max_slope": 9.94,
+        "elevation_std": 2.14,
+        "river_distance": 244.7,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 1300,
+      "coordinates": {
+        "longitude": 309702.7816509806,
+        "latitude": 2652677.6901718676,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "田後隆",
+        "phone": "8528658"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2998",
+      "name": "聖地慈惠堂",
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "address": "慈惠三街136號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 21.23,
+        "max_slope": 11.53,
+        "elevation_std": 2.14,
+        "river_distance": 249.1,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 700,
+      "coordinates": {
+        "longitude": 309631.409648486,
+        "latitude": 2652710.6191330003,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "震災,土石流",
+      "manager": {
+        "name": "劉幫政",
+        "phone": "8521334"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2999",
+      "name": "中正體育館",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "公園路53號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 9.31,
+        "max_slope": 26.36,
+        "elevation_std": 4.89,
+        "river_distance": 163.6,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 593,
+      "coordinates": {
+        "longitude": 312501.11646667315,
+        "latitude": 2652722.834125595,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "劉國華",
+        "phone": "03-8580686"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3004",
+      "name": "明義國小",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "明義街107號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 7.88,
+        "max_slope": 5.38,
+        "elevation_std": 1.69,
+        "river_distance": 466.8,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 185,
+      "coordinates": {
+        "longitude": 311350.72366278444,
+        "latitude": 2652828.6215013145,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "郭文隆",
+        "phone": "03-8326686"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3021",
+      "name": "花蓮市公所",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "林森路252號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 6.63,
+        "max_slope": 18.35,
+        "elevation_std": 1.65,
+        "river_distance": 146.5,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 37,
+      "coordinates": {
+        "longitude": 311746.1173243366,
+        "latitude": 2653173.652493013,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "彭莉萍",
+        "phone": "03-8322141"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3023",
+      "name": "慶豐活動中心",
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "address": "慶北一街237號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 43.06,
+        "max_slope": 8.79,
+        "elevation_std": 3.05,
+        "river_distance": 395.9,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 61,
+      "coordinates": {
+        "longitude": 307309.23721932294,
+        "latitude": 2653199.5399956475,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "震災,土石流,海嘯",
+      "manager": {
+        "name": "鄭高富",
+        "phone": "8535375"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3047",
+      "name": "南美崙營區",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "新興路80號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 53.24,
+        "max_slope": 35.22,
+        "elevation_std": 17.34,
+        "river_distance": 641.5,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 300,
+      "coordinates": {
+        "longitude": 312648.58435625397,
+        "latitude": 2653908.5379339955,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "姜富川中校參謀官",
+        "phone": "03-8358100轉838413"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3079",
+      "name": "花蓮高工",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "府前路27號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 28.14,
+        "max_slope": 31.76,
+        "elevation_std": 6.63,
+        "river_distance": 868.1,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 310,
+      "coordinates": {
+        "longitude": 313071.0804059317,
+        "latitude": 2655017.925697832,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "周婉茹",
+        "phone": "03-8226108"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3080",
+      "name": "慈濟大學人文社會學院",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "介仁街67號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 43.07,
+        "max_slope": 16.94,
+        "elevation_std": 4.12,
+        "river_distance": 263.0,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 316,
+      "coordinates": {
+        "longitude": 308339.4247329008,
+        "latitude": 2655108.6375736566,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "林憲國",
+        "phone": "03-8572677"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3093",
+      "name": "行政院國軍退除役官兵輔導委員會花",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "府前路29號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 20.67,
+        "max_slope": 31.14,
+        "elevation_std": 7.12,
+        "river_distance": 714.1,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 10,
+      "coordinates": {
+        "longitude": 312896.6529663455,
+        "latitude": 2655349.4200507635,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "陳國榮",
+        "phone": "03-8223111"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3094",
+      "name": "民孝社區活動中心",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "林園一街16號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 15.05,
+        "max_slope": 23.3,
+        "elevation_std": 7.11,
+        "river_distance": 451.5,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 54,
+      "coordinates": {
+        "longitude": 314198.7323956301,
+        "latitude": 2655410.5709956684,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "黃石貴",
+        "phone": "03-8223273"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3095",
+      "name": "衛生福利部東區老人之家養護院區",
+      "county": "花蓮縣",
+      "township": "新城鄉",
+      "address": "嘉南路2巷13號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 12.59,
+        "max_slope": 28.22,
+        "elevation_std": 4.82,
+        "river_distance": 268.8,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 180,
+      "coordinates": {
+        "longitude": 312488.8067276875,
+        "latitude": 2655546.992250494,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "范家榮",
+        "phone": "03-8222831"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3098",
+      "name": "花蓮縣立體育場",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "達固湖灣大路23號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 29.63,
+        "max_slope": 12.55,
+        "elevation_std": 4.77,
+        "river_distance": 239.5,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 527,
+      "coordinates": {
+        "longitude": 309212.4667098704,
+        "latitude": 2655588.455481341,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "林維聖",
+        "phone": "03-858068615"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3100",
+      "name": "嘉新社區活動中心",
+      "county": "花蓮縣",
+      "township": "新城鄉",
+      "address": "6鄰嘉南一街43巷5號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 10.55,
+        "max_slope": 18.34,
+        "elevation_std": 1.89,
+        "river_distance": 76.7,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 71,
+      "coordinates": {
+        "longitude": 312294.53245335544,
+        "latitude": 2655767.6534793847,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "邱明雄",
+        "phone": "8221227"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3113",
+      "name": "花蓮港天宮",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "中山路1段500巷15號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 21.57,
+        "max_slope": 9.96,
+        "elevation_std": 3.06,
+        "river_distance": 139.5,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 300,
+      "coordinates": {
+        "longitude": 309739.8628047562,
+        "latitude": 2655989.3556254916,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "蘇正凱總幹事",
+        "phone": "03-8560017"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3119",
+      "name": "國福社區活動中心",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "沙基拉雅街111號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 24.86,
+        "max_slope": 9.96,
+        "elevation_std": 3.03,
+        "river_distance": 246.5,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 35,
+      "coordinates": {
+        "longitude": 309199.3636095987,
+        "latitude": 2656297.220448415,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,海嘯",
+      "manager": {
+        "name": "呂啟明",
+        "phone": "03-8580837"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3136",
+      "name": "佳林社區活動中心",
+      "county": "花蓮縣",
+      "township": "新城鄉",
+      "address": "民有2街29號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 13.39,
+        "max_slope": 20.71,
+        "elevation_std": 3.07,
+        "river_distance": 135.2,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 36,
+      "coordinates": {
+        "longitude": 311269.7299100743,
+        "latitude": 2657490.9888671185,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "何禮飛",
+        "phone": "8260919"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3141",
+      "name": "國軍805醫院",
+      "county": "花蓮縣",
+      "township": "新城鄉",
+      "address": "嘉里路163號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 15.05,
+        "max_slope": 11.1,
+        "elevation_std": 2.09,
+        "river_distance": 413.6,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 311786.9695272626,
+        "latitude": 2657858.698955304,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "高志雄",
+        "phone": "03-8263151"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3149",
+      "name": "七星潭社區活動中心",
+      "county": "花蓮縣",
+      "township": "新城鄉",
+      "address": "明潭街27號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 17.13,
+        "max_slope": 27.98,
+        "elevation_std": 11.92,
+        "river_distance": 104.6,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 27,
+      "coordinates": {
+        "longitude": 314064.30253843375,
+        "latitude": 2658167.7458737963,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "李添富",
+        "phone": "8265717"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3150",
+      "name": "基督教芥菜種會",
+      "county": "花蓮縣",
+      "township": "新城鄉",
+      "address": "北埔路13號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 15.91,
+        "max_slope": 11.1,
+        "elevation_std": 2.04,
+        "river_distance": 387.5,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 41,
+      "coordinates": {
+        "longitude": 311663.4190008049,
+        "latitude": 2658201.5028374875,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "吳雅琴",
+        "phone": "03-8260653"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3166",
+      "name": "北埔社區活動中心",
+      "county": "花蓮縣",
+      "township": "新城鄉",
+      "address": "北埔路259號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 18.41,
+        "max_slope": 10.31,
+        "elevation_std": 1.65,
+        "river_distance": 406.4,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 35,
+      "coordinates": {
+        "longitude": 311355.1137456691,
+        "latitude": 2658931.152711223,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "王秋香",
+        "phone": "8269669"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3183",
+      "name": "樹林腳社區活動中心",
+      "county": "花蓮縣",
+      "township": "新城鄉",
+      "address": "樹林街57巷9號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 23.68,
+        "max_slope": 15.53,
+        "elevation_std": 2.74,
+        "river_distance": 208.2,
+        "river_distance_category": "< 500m"
+      },
+      "capacity": 39,
+      "coordinates": {
+        "longitude": 310791.23435302544,
+        "latitude": 2659659.499103672,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "王秋香",
+        "phone": "8269669"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3258",
+      "name": "景美活動中心",
+      "county": "花蓮縣",
+      "township": "秀林鄉",
+      "address": "加灣106號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 47.32,
+        "max_slope": 53.93,
+        "elevation_std": 46.34,
+        "river_distance": 872.3,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 311687.98845799215,
+        "latitude": 2664293.0882638684,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "呂愛美",
+        "phone": "03-8267603"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3357",
+      "name": "秀林國小收容所",
+      "county": "花蓮縣",
+      "township": "秀林鄉",
+      "address": "秀林路76號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 54.64,
+        "max_slope": 58.75,
+        "elevation_std": 40.62,
+        "river_distance": 1093.9,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 313470.2378960009,
+        "latitude": 2668232.710153511,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "總務主任林正雄",
+        "phone": "03-8611393"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3482",
+      "name": "崇德國小收容所",
+      "county": "花蓮縣",
+      "township": "秀林鄉",
+      "address": "72號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 52.22,
+        "max_slope": 62.16,
+        "elevation_std": 45.54,
+        "river_distance": 1763.8,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 316293.823626376,
+        "latitude": 2673118.8446475975,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "陳月華",
+        "phone": "03-8621201"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3789",
+      "name": "和平活動中心",
+      "county": "花蓮縣",
+      "township": "秀林鄉",
+      "address": "三鄰108號",
+      "risk_level": "高風險",
+      "terrain_metrics": {
+        "mean_elevation": 34.33,
+        "max_slope": 46.29,
+        "elevation_std": 30.48,
+        "river_distance": 872.5,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 325952.2048332845,
+        "latitude": 2689371.3335825014,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "蔡金郎",
+        "phone": "03-8681113"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2792",
+      "name": "月眉活動中心",
+      "county": "花蓮縣",
+      "township": "壽豐鄉",
+      "address": "月眉路三段108號",
+      "risk_level": "中風險",
+      "terrain_metrics": {
+        "mean_elevation": 33.85,
+        "max_slope": 16.64,
+        "elevation_std": 2.53,
+        "river_distance": 848.3,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 53,
+      "coordinates": {
+        "longitude": 306409.0831830125,
+        "latitude": 2644014.6725255945,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "黃明輝",
+        "phone": "03-8631116"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2804",
+      "name": "志學活動中心",
+      "county": "花蓮縣",
+      "township": "壽豐鄉",
+      "address": "中正路120巷13號",
+      "risk_level": "中風險",
+      "terrain_metrics": {
+        "mean_elevation": 46.38,
+        "max_slope": 8.9,
+        "elevation_std": 2.51,
+        "river_distance": 818.5,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 40,
+      "coordinates": {
+        "longitude": 304186.95561039296,
+        "latitude": 2644637.4170299126,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "徐琬玲",
+        "phone": "03-8661800"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2970",
+      "name": "南昌活動中心",
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "address": "文化七街64號",
+      "risk_level": "中風險",
+      "terrain_metrics": {
+        "mean_elevation": 25.8,
+        "max_slope": 4.22,
+        "elevation_std": 2.24,
+        "river_distance": 608.2,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 72,
+      "coordinates": {
+        "longitude": 308993.76670438534,
+        "latitude": 2651866.264188817,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "震災,土石流,海嘯",
+      "manager": {
+        "name": "陳振興",
+        "phone": "8521081"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2973",
+      "name": "中正國小",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "中正路210號",
+      "risk_level": "中風險",
+      "terrain_metrics": {
+        "mean_elevation": 10.05,
+        "max_slope": 5.64,
+        "elevation_std": 2.06,
+        "river_distance": 595.6,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 187,
+      "coordinates": {
+        "longitude": 311028.5243144549,
+        "latitude": 2652018.7511699945,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "陳世文",
+        "phone": "03-8322819"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2982",
+      "name": "花蓮城隍廟香客大樓",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "成功街169號",
+      "risk_level": "中風險",
+      "terrain_metrics": {
+        "mean_elevation": 5.56,
+        "max_slope": 5.16,
+        "elevation_std": 1.65,
+        "river_distance": 691.1,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 311648.498043181,
+        "latitude": 2652209.6811313992,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "孫吉造",
+        "phone": "03-8222854"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2986",
+      "name": "五穀宮",
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "address": "中山路三段99巷18號",
+      "risk_level": "中風險",
+      "terrain_metrics": {
+        "mean_elevation": 29.43,
+        "max_slope": 9.11,
+        "elevation_std": 2.16,
+        "river_distance": 632.1,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 70,
+      "coordinates": {
+        "longitude": 308432.4173806327,
+        "latitude": 2652262.676074288,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "林俊德",
+        "phone": "8521334"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2991",
+      "name": "忠孝國小",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "中華路298號",
+      "risk_level": "中風險",
+      "terrain_metrics": {
+        "mean_elevation": 11.0,
+        "max_slope": 5.38,
+        "elevation_std": 1.9,
+        "river_distance": 838.7,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 47,
+      "coordinates": {
+        "longitude": 310914.7463592211,
+        "latitude": 2652450.2038227036,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "程立",
+        "phone": "03-8351218"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2992",
+      "name": "主權社區活動中心",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "中原路666號",
+      "risk_level": "中風險",
+      "terrain_metrics": {
+        "mean_elevation": 14.71,
+        "max_slope": 7.49,
+        "elevation_std": 2.0,
+        "river_distance": 513.6,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 72,
+      "coordinates": {
+        "longitude": 310426.23016881704,
+        "latitude": 2652459.2134258924,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "徐淑憶",
+        "phone": "03-8333749"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3000",
+      "name": "國風國中",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "林政街7號",
+      "risk_level": "中風險",
+      "terrain_metrics": {
+        "mean_elevation": 13.42,
+        "max_slope": 6.08,
+        "elevation_std": 2.13,
+        "river_distance": 850.3,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 800,
+      "coordinates": {
+        "longitude": 310587.74361901823,
+        "latitude": 2652770.0024400335,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "王錦懋",
+        "phone": "03-8323847"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3025",
+      "name": "國立花蓮農業職業學校",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "建國路161號",
+      "risk_level": "中風險",
+      "terrain_metrics": {
+        "mean_elevation": 10.88,
+        "max_slope": 6.08,
+        "elevation_std": 1.79,
+        "river_distance": 897.5,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 382,
+      "coordinates": {
+        "longitude": 310951.68752803485,
+        "latitude": 2653336.3841377515,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "賴世榮",
+        "phone": "03-8312313"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3035",
+      "name": "花蓮高商",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "中山路418號",
+      "risk_level": "中風險",
+      "terrain_metrics": {
+        "mean_elevation": 9.18,
+        "max_slope": 7.71,
+        "elevation_std": 1.49,
+        "river_distance": 568.1,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 266,
+      "coordinates": {
+        "longitude": 311306.46848761535,
+        "latitude": 2653659.0801548334,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "邱志恆",
+        "phone": "03-8322532210"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3049",
+      "name": "永安活動中心",
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "address": "太昌路488號",
+      "risk_level": "中風險",
+      "terrain_metrics": {
+        "mean_elevation": 39.78,
+        "max_slope": 5.12,
+        "elevation_std": 3.56,
+        "river_distance": 720.3,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 156,
+      "coordinates": {
+        "longitude": 308313.72140980465,
+        "latitude": 2653923.479843969,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "震災,土石流,海嘯",
+      "manager": {
+        "name": "郭仁添",
+        "phone": "8566167"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3061",
+      "name": "鑄強國小",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "永興路20號",
+      "risk_level": "中風險",
+      "terrain_metrics": {
+        "mean_elevation": 31.57,
+        "max_slope": 9.58,
+        "elevation_std": 5.08,
+        "river_distance": 958.2,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 293,
+      "coordinates": {
+        "longitude": 313643.7628775192,
+        "latitude": 2654367.010353024,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "葉克文",
+        "phone": "03-8223787"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3074",
+      "name": "慈濟大學附設國民中學,小學",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "介仁街176號",
+      "risk_level": "中風險",
+      "terrain_metrics": {
+        "mean_elevation": 41.8,
+        "max_slope": 11.68,
+        "elevation_std": 3.53,
+        "river_distance": 585.9,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 344,
+      "coordinates": {
+        "longitude": 308462.7387664999,
+        "latitude": 2654810.107735025,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "蔡亮雄",
+        "phone": "03-8572823"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3075",
+      "name": "美崙國中",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "化道路40巷1號",
+      "risk_level": "中風險",
+      "terrain_metrics": {
+        "mean_elevation": 22.39,
+        "max_slope": 20.78,
+        "elevation_std": 5.96,
+        "river_distance": 833.9,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 193,
+      "coordinates": {
+        "longitude": 313865.14869428816,
+        "latitude": 2654921.763620341,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "吳斯美",
+        "phone": "03-8223537"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3085",
+      "name": "私立四維高級中學",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "中山路1段200號",
+      "risk_level": "中風險",
+      "terrain_metrics": {
+        "mean_elevation": 19.47,
+        "max_slope": 7.01,
+        "elevation_std": 2.86,
+        "river_distance": 997.7,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 500,
+      "coordinates": {
+        "longitude": 310190.86503145884,
+        "latitude": 2655193.820784057,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "許素卿",
+        "phone": "03-8561455"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3097",
+      "name": "大陳二村活動中心",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "民光483-1號",
+      "risk_level": "中風險",
+      "terrain_metrics": {
+        "mean_elevation": 15.68,
+        "max_slope": 22.58,
+        "elevation_std": 5.62,
+        "river_distance": 523.8,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 63,
+      "coordinates": {
+        "longitude": 312753.1440054266,
+        "latitude": 2655592.448897075,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "何芳玲",
+        "phone": "03-8241064"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3181",
+      "name": "新城鄉立圖書館",
+      "county": "花蓮縣",
+      "township": "新城鄉",
+      "address": "光復路572號",
+      "risk_level": "中風險",
+      "terrain_metrics": {
+        "mean_elevation": 20.08,
+        "max_slope": 5.42,
+        "elevation_std": 1.71,
+        "river_distance": 785.1,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 58,
+      "coordinates": {
+        "longitude": 311454.0730370491,
+        "latitude": 2659573.9497985444,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "黃志明",
+        "phone": "03-8261790"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3182",
+      "name": "新城鄉原住民文化館",
+      "county": "花蓮縣",
+      "township": "新城鄉",
+      "address": "大安街1號",
+      "risk_level": "中風險",
+      "terrain_metrics": {
+        "mean_elevation": 19.95,
+        "max_slope": 5.04,
+        "elevation_std": 1.68,
+        "river_distance": 872.4,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 90,
+      "coordinates": {
+        "longitude": 311514.8156838089,
+        "latitude": 2659640.663233151,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "陳薇",
+        "phone": "03-8267223"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3205",
+      "name": "康樂社區活動中心",
+      "county": "花蓮縣",
+      "township": "新城鄉",
+      "address": "廣安1街112號",
+      "risk_level": "中風險",
+      "terrain_metrics": {
+        "mean_elevation": 18.58,
+        "max_slope": 15.25,
+        "elevation_std": 1.69,
+        "river_distance": 852.0,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 30,
+      "coordinates": {
+        "longitude": 312027.56785887753,
+        "latitude": 2661116.9041504785,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "賴明進",
+        "phone": "03-8260352"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3206",
+      "name": "佳民國小收容所",
+      "county": "花蓮縣",
+      "township": "秀林鄉",
+      "address": "119號",
+      "risk_level": "中風險",
+      "terrain_metrics": {
+        "mean_elevation": 29.34,
+        "max_slope": 10.3,
+        "elevation_std": 6.5,
+        "river_distance": 998.5,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 60,
+      "coordinates": {
+        "longitude": 310959.23594585096,
+        "latitude": 2661122.387257849,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "總務主任黃寶賢",
+        "phone": "03-8264900"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3312",
+      "name": "北三棧社區活動中心",
+      "county": "花蓮縣",
+      "township": "新城鄉",
+      "address": "順安52-2號",
+      "risk_level": "中風險",
+      "terrain_metrics": {
+        "mean_elevation": 12.33,
+        "max_slope": 12.92,
+        "elevation_std": 2.98,
+        "river_distance": 740.0,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 35,
+      "coordinates": {
+        "longitude": 313130.65089337336,
+        "latitude": 2666868.911782414,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "黃仲祥",
+        "phone": "8611280"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1434",
+      "name": "新興竹田聯合社區活動中心",
+      "county": "花蓮縣",
+      "township": "富里鄉",
+      "address": "1鄰東竹10號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 238.53,
+        "max_slope": 26.1,
+        "elevation_std": 26.83,
+        "river_distance": 585.8,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 80,
+      "coordinates": {
+        "longitude": 279668.67093347164,
+        "latitude": 2569349.7992865634,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "陳韋睿",
+        "phone": "03-8821423"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1474",
+      "name": "萬寧社區活動中心",
+      "county": "花蓮縣",
+      "township": "富里鄉",
+      "address": "7鄰鎮寧100號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 185.01,
+        "max_slope": 20.54,
+        "elevation_std": 6.92,
+        "river_distance": 587.0,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 280512.44457449514,
+        "latitude": 2572108.877798535,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "彭家玲",
+        "phone": "03-8861120"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1487",
+      "name": "東里社區活動中心",
+      "county": "花蓮縣",
+      "township": "富里鄉",
+      "address": "1鄰福安路6-1號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 163.92,
+        "max_slope": 20.56,
+        "elevation_std": 5.13,
+        "river_distance": 660.1,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 281224.90691317216,
+        "latitude": 2573915.3905474506,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "廖維正",
+        "phone": "03-8861165"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1564",
+      "name": "玉里慈惠堂",
+      "county": "花蓮縣",
+      "township": "玉里鎮",
+      "address": "信義路5號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 134.18,
+        "max_slope": 7.03,
+        "elevation_std": 3.71,
+        "river_distance": 516.2,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 40,
+      "coordinates": {
+        "longitude": 282100.5619875082,
+        "latitude": 2580583.733534773,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "何正雄",
+        "phone": "03-8882921"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1576",
+      "name": "中正堂",
+      "county": "花蓮縣",
+      "township": "玉里鎮",
+      "address": "中正路144號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 131.78,
+        "max_slope": 8.89,
+        "elevation_std": 3.59,
+        "river_distance": 1176.1,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 282241.87368398387,
+        "latitude": 2581436.7332036756,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "邱國峰",
+        "phone": "03-8883166206"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1894",
+      "name": "花蓮縣立瑞穗國民中學",
+      "county": "花蓮縣",
+      "township": "瑞穗鄉",
+      "address": "成功北路18號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 100.48,
+        "max_slope": 8.31,
+        "elevation_std": 5.05,
+        "river_distance": 1144.1,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 200,
+      "coordinates": {
+        "longitude": 288391.68619732547,
+        "latitude": 2599502.2313438873,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "賴慶翰",
+        "phone": "03-8873111"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "1902",
+      "name": "瑞穗社區活動中心",
+      "county": "花蓮縣",
+      "township": "瑞穗鄉",
+      "address": "14鄰民生街41號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 94.07,
+        "max_slope": 8.31,
+        "elevation_std": 4.98,
+        "river_distance": 830.4,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 30,
+      "coordinates": {
+        "longitude": 288677.1936651807,
+        "latitude": 2599680.1688207136,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "吳萬德",
+        "phone": "03-8872964"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2060",
+      "name": "富民社區活動中心",
+      "county": "花蓮縣",
+      "township": "瑞穗鄉",
+      "address": "2鄰中正路一段208之1號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 164.61,
+        "max_slope": 15.38,
+        "elevation_std": 5.12,
+        "river_distance": 725.7,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 30,
+      "coordinates": {
+        "longitude": 288226.70197363914,
+        "latitude": 2607929.333227852,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "劉賢明",
+        "phone": "03-8811149"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2076",
+      "name": "富源社區活動中心",
+      "county": "花蓮縣",
+      "township": "瑞穗鄉",
+      "address": "10鄰學士路31號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 168.86,
+        "max_slope": 5.97,
+        "elevation_std": 5.11,
+        "river_distance": 1114.4,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 30,
+      "coordinates": {
+        "longitude": 288368.64796110877,
+        "latitude": 2608295.15838737,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "周玉梅",
+        "phone": "03-8811434"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2077",
+      "name": "富源消防分隊",
+      "county": "花蓮縣",
+      "township": "瑞穗鄉",
+      "address": "9鄰中正路157號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 168.3,
+        "max_slope": 5.97,
+        "elevation_std": 5.18,
+        "river_distance": 1158.3,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 75,
+      "coordinates": {
+        "longitude": 288419.6259741326,
+        "latitude": 2608317.440952981,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "方小明",
+        "phone": "03-8811885"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2085",
+      "name": "富興社區活動中心",
+      "county": "花蓮縣",
+      "township": "瑞穗鄉",
+      "address": "13鄰東興路134號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 173.23,
+        "max_slope": 6.91,
+        "elevation_std": 6.42,
+        "river_distance": 1466.7,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 30,
+      "coordinates": {
+        "longitude": 289571.87411360134,
+        "latitude": 2608752.414481564,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "莊明州",
+        "phone": "03-8811414"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2143",
+      "name": "大富國小",
+      "county": "花蓮縣",
+      "township": "光復鄉",
+      "address": "明德路29巷12號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 181.81,
+        "max_slope": 11.29,
+        "elevation_std": 6.1,
+        "river_distance": 632.9,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 80,
+      "coordinates": {
+        "longitude": 289890.75414091244,
+        "latitude": 2611588.325410638,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "郭瑛忠",
+        "phone": "03-8701049"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2185",
+      "name": "馬佛活動中心",
+      "county": "花蓮縣",
+      "township": "光復鄉",
+      "address": "民有街51巷3-1號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 136.6,
+        "max_slope": 8.2,
+        "elevation_std": 4.39,
+        "river_distance": 693.1,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 100,
+      "coordinates": {
+        "longitude": 293820.2604819259,
+        "latitude": 2614800.1163571323,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "高有民",
+        "phone": "03-8702206"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2337",
+      "name": "長橋社區活動中心",
+      "county": "花蓮縣",
+      "township": "鳳林鎮",
+      "address": "長橋路4號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 140.14,
+        "max_slope": 6.27,
+        "elevation_std": 3.42,
+        "river_distance": 1047.9,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 292776.0564655077,
+        "latitude": 2622936.8042222606,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "董經碩",
+        "phone": "03-8751131"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2384",
+      "name": "鳳信社區活動中心",
+      "county": "花蓮縣",
+      "township": "鳳林鎮",
+      "address": "中正路1段120巷24號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 118.37,
+        "max_slope": 7.18,
+        "elevation_std": 2.49,
+        "river_distance": 1341.6,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 295206.2560913146,
+        "latitude": 2625159.091149558,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "傅金棟",
+        "phone": "03-8764212"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2397",
+      "name": "樂活會館",
+      "county": "花蓮縣",
+      "township": "鳳林鎮",
+      "address": "中華路2號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 106.33,
+        "max_slope": 6.13,
+        "elevation_std": 2.19,
+        "river_distance": 1282.9,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 150,
+      "coordinates": {
+        "longitude": 295808.6581659951,
+        "latitude": 2626436.5609186357,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "詹芳雅",
+        "phone": "03-8762771轉191"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2401",
+      "name": "鳳林鎮藝文中心",
+      "county": "花蓮縣",
+      "township": "鳳林鎮",
+      "address": "中正路2段1號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 106.01,
+        "max_slope": 11.38,
+        "elevation_std": 2.21,
+        "river_distance": 1030.9,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 300,
+      "coordinates": {
+        "longitude": 295589.0924860327,
+        "latitude": 2626622.1454475936,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "巫賢偉",
+        "phone": "03-8762031#14"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2403",
+      "name": "鳳林國中進德堂",
+      "county": "花蓮縣",
+      "township": "鳳林鎮",
+      "address": "鳳林鎮光復路8號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 104.43,
+        "max_slope": 11.38,
+        "elevation_std": 2.19,
+        "river_distance": 987.1,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 350,
+      "coordinates": {
+        "longitude": 295751.85491768294,
+        "latitude": 2626733.404734734,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "鍾孔麟",
+        "phone": "03-8762021"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2405",
+      "name": "鳳林鎮公所",
+      "county": "花蓮縣",
+      "township": "鳳林鎮",
+      "address": "光華路124號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 102.27,
+        "max_slope": 5.69,
+        "elevation_std": 2.33,
+        "river_distance": 1064.1,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 80,
+      "coordinates": {
+        "longitude": 296057.405814852,
+        "latitude": 2626822.9692104594,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "蕭文龍",
+        "phone": "03-8762772"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2410",
+      "name": "鳳禮,鳳智里活動中心",
+      "county": "花蓮縣",
+      "township": "鳳林鎮",
+      "address": "大同街7-1號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 101.65,
+        "max_slope": 9.52,
+        "elevation_std": 2.32,
+        "river_distance": 900.0,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 60,
+      "coordinates": {
+        "longitude": 295975.39471275907,
+        "latitude": 2626966.680045782,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "張燕春",
+        "phone": "03-8763910"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2422",
+      "name": "鳳仁社區活動中心",
+      "county": "花蓮縣",
+      "township": "鳳林鎮",
+      "address": "中華路111號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 97.9,
+        "max_slope": 9.52,
+        "elevation_std": 2.45,
+        "river_distance": 677.1,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 296076.00015697815,
+        "latitude": 2627387.837813011,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "劉清盛",
+        "phone": "03-8763174"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2429",
+      "name": "鳳仁國小羽球館",
+      "county": "花蓮縣",
+      "township": "鳳林鎮",
+      "address": "鳳林鎮光復路94號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 96.93,
+        "max_slope": 9.52,
+        "elevation_std": 2.35,
+        "river_distance": 536.0,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 300,
+      "coordinates": {
+        "longitude": 296055.1198463242,
+        "latitude": 2627542.8173054866,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "鍾肇憲",
+        "phone": "03-8762201"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2433",
+      "name": "大榮2村社區活動中心",
+      "county": "花蓮縣",
+      "township": "鳳林鎮",
+      "address": "復興路69號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 87.83,
+        "max_slope": 3.79,
+        "elevation_std": 1.96,
+        "river_distance": 1041.7,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 297665.34732841694,
+        "latitude": 2627669.842857021,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "劉清盛",
+        "phone": "03-8763419"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2434",
+      "name": "大榮1村社區活動中心",
+      "county": "花蓮縣",
+      "township": "鳳林鎮",
+      "address": "鳳林鎮大榮3路15號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 87.83,
+        "max_slope": 3.79,
+        "elevation_std": 1.96,
+        "river_distance": 1041.7,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 297665.34732841694,
+        "latitude": 2627669.842857021,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "劉清盛",
+        "phone": "03-8763419"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2480",
+      "name": "北林3村社區活動中心",
+      "county": "花蓮縣",
+      "township": "鳳林鎮",
+      "address": "民和路1號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 82.82,
+        "max_slope": 5.81,
+        "elevation_std": 2.58,
+        "river_distance": 510.9,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 298006.4701388893,
+        "latitude": 2629321.1051800423,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "土石流",
+      "manager": {
+        "name": "戴佳明",
+        "phone": "8761724"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2505",
+      "name": "南平社區活動中心",
+      "county": "花蓮縣",
+      "township": "鳳林鎮",
+      "address": "自強路368-1號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 111.12,
+        "max_slope": 8.65,
+        "elevation_std": 4.22,
+        "river_distance": 626.9,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 296717.02230858,
+        "latitude": 2630922.7286204346,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "江麗琴",
+        "phone": "03-8771735"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2509",
+      "name": "見晴國民小學",
+      "county": "花蓮縣",
+      "township": "鳳林鎮",
+      "address": "7鄰89號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 120.89,
+        "max_slope": 6.2,
+        "elevation_std": 4.01,
+        "river_distance": 521.0,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 130,
+      "coordinates": {
+        "longitude": 296059.54389548796,
+        "latitude": 2631121.296731801,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "馬麗琴",
+        "phone": "03-8771034"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2561",
+      "name": "林榮社區活動中心",
+      "county": "花蓮縣",
+      "township": "鳳林鎮",
+      "address": "永康路54號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 154.04,
+        "max_slope": 12.71,
+        "elevation_std": 4.16,
+        "river_distance": 673.9,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 295853.28934032726,
+        "latitude": 2633334.2651454727,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流",
+      "manager": {
+        "name": "江麗琴",
+        "phone": "03-8771014"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2619",
+      "name": "豐坪活動中心",
+      "county": "花蓮縣",
+      "township": "壽豐鄉",
+      "address": "豐坪路2段73號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 51.1,
+        "max_slope": 4.43,
+        "elevation_std": 2.95,
+        "river_distance": 1383.9,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 32,
+      "coordinates": {
+        "longitude": 301913.83432855364,
+        "latitude": 2636854.4129382023,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "曾振倫",
+        "phone": "03-8652803"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2639",
+      "name": "豐山國小",
+      "county": "花蓮縣",
+      "township": "壽豐鄉",
+      "address": "中山路41號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 54.04,
+        "max_slope": 6.98,
+        "elevation_std": 2.82,
+        "river_distance": 842.3,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 50,
+      "coordinates": {
+        "longitude": 300096.14484753564,
+        "latitude": 2638099.457126402,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "林忠宏",
+        "phone": "03-8651640"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2643",
+      "name": "豐山活動中心",
+      "county": "花蓮縣",
+      "township": "壽豐鄉",
+      "address": "中山路127巷15號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 51.64,
+        "max_slope": 6.98,
+        "elevation_std": 2.61,
+        "river_distance": 1001.6,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 47,
+      "coordinates": {
+        "longitude": 300278.9609875577,
+        "latitude": 2638255.1414064784,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "陳春盛",
+        "phone": "03-8652801"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2876",
+      "name": "光華活動中心",
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "address": "光華二街200號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 32.88,
+        "max_slope": 6.46,
+        "elevation_std": 2.96,
+        "river_distance": 1587.3,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 37,
+      "coordinates": {
+        "longitude": 308837.2711679498,
+        "latitude": 2647834.244689227,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "葉光南",
+        "phone": "8422057"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2902",
+      "name": "干城活動中心",
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "address": "干城一街97巷1號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 75.87,
+        "max_slope": 10.94,
+        "elevation_std": 3.44,
+        "river_distance": 1097.7,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 35,
+      "coordinates": {
+        "longitude": 305472.2508451945,
+        "latitude": 2649304.934271758,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "林世昌",
+        "phone": "8526086"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2912",
+      "name": "仁安活動中心",
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "address": "南海三街71號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 11.67,
+        "max_slope": 5.31,
+        "elevation_std": 2.48,
+        "river_distance": 1402.8,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 63,
+      "coordinates": {
+        "longitude": 310742.7687566141,
+        "latitude": 2649802.4862442478,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "蔡文隆",
+        "phone": "8422948"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2916",
+      "name": "南華活動中心",
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "address": "南華四街123號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 66.21,
+        "max_slope": 5.04,
+        "elevation_std": 3.54,
+        "river_distance": 1921.4,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 63,
+      "coordinates": {
+        "longitude": 306111.21022598166,
+        "latitude": 2649894.398864183,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "蕭萬生",
+        "phone": "8534573"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2921",
+      "name": "稻香活動中心",
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "address": "慶豐路79號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 34.47,
+        "max_slope": 4.4,
+        "elevation_std": 2.99,
+        "river_distance": 1955.8,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 40,
+      "coordinates": {
+        "longitude": 308593.7440496553,
+        "latitude": 2650136.890782302,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "鄧桂英",
+        "phone": "8533083"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2922",
+      "name": "永興活動中心",
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "address": "永興七街86號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 43.37,
+        "max_slope": 5.24,
+        "elevation_std": 3.11,
+        "river_distance": 2418.0,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 53,
+      "coordinates": {
+        "longitude": 307840.47894341487,
+        "latitude": 2650155.9878119626,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "陳源忠",
+        "phone": "8526058"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2923",
+      "name": "仁和活動中心",
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "address": "南海三街314號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 20.86,
+        "max_slope": 5.95,
+        "elevation_std": 2.63,
+        "river_distance": 1489.5,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 101,
+      "coordinates": {
+        "longitude": 309804.2419321524,
+        "latitude": 2650308.008831569,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "賴明章",
+        "phone": "8523002"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2965",
+      "name": "福興活動中心",
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "address": "福德街1號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 42.0,
+        "max_slope": 3.98,
+        "elevation_std": 2.74,
+        "river_distance": 1732.1,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 106,
+      "coordinates": {
+        "longitude": 307233.8381564572,
+        "latitude": 2651693.0096503943,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "黃朝彬",
+        "phone": "8526216"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2981",
+      "name": "吉安國小",
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "address": "吉安路二段97號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 38.52,
+        "max_slope": 6.23,
+        "elevation_std": 2.52,
+        "river_distance": 1282.3,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 223,
+      "coordinates": {
+        "longitude": 307272.5569393298,
+        "latitude": 2652191.5485270284,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "廖必偉",
+        "phone": "8523984"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "2984",
+      "name": "吉安活動中心",
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "address": "中興路355巷7號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 37.27,
+        "max_slope": 6.23,
+        "elevation_std": 2.49,
+        "river_distance": 1185.8,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 32,
+      "coordinates": {
+        "longitude": 307425.11702983244,
+        "latitude": 2652214.3086705855,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "震災,土石流,海嘯",
+      "manager": {
+        "name": "溫金勝",
+        "phone": "8535282"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3036",
+      "name": "北昌活動中心",
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "address": "南華四街123號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 14.77,
+        "max_slope": 6.08,
+        "elevation_std": 2.14,
+        "river_distance": 1323.9,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 83,
+      "coordinates": {
+        "longitude": 310512.53837737814,
+        "latitude": 2653711.0845704824,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "震災,土石流,海嘯",
+      "manager": {
+        "name": "黃加成",
+        "phone": "8577346"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3064",
+      "name": "太昌活動中心",
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "address": "太昌路488號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 55.97,
+        "max_slope": 11.35,
+        "elevation_std": 4.07,
+        "river_distance": 685.3,
+        "river_distance_category": "< 1000m"
+      },
+      "capacity": 80,
+      "coordinates": {
+        "longitude": 307375.54933881585,
+        "latitude": 2654429.156286673,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流",
+      "manager": {
+        "name": "周明宗",
+        "phone": "8569236"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3069",
+      "name": "明廉國小",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "中山路903號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 16.95,
+        "max_slope": 6.25,
+        "elevation_std": 2.09,
+        "river_distance": 1410.5,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 51,
+      "coordinates": {
+        "longitude": 310508.79908911,
+        "latitude": 2654597.0928467764,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "李玉祥",
+        "phone": "03-8569088"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3076",
+      "name": "自強國中",
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "address": "裕祥路89號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 13.66,
+        "max_slope": 22.97,
+        "elevation_std": 1.65,
+        "river_distance": 1154.0,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 330,
+      "coordinates": {
+        "longitude": 310955.1299804578,
+        "latitude": 2654920.1679820837,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "鄭程議",
+        "phone": "03-8579338"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3173",
+      "name": "大漢社區活動中心",
+      "county": "花蓮縣",
+      "township": "新城鄉",
+      "address": "19鄰民有街101號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 16.71,
+        "max_slope": 5.76,
+        "elevation_std": 0.99,
+        "river_distance": 1159.5,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 70,
+      "coordinates": {
+        "longitude": 312045.50354143674,
+        "latitude": 2659233.1654113787,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "李添富",
+        "phone": "8265717"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3175",
+      "name": "復興南營區",
+      "county": "花蓮縣",
+      "township": "新城鄉",
+      "address": "民有街2號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 16.32,
+        "max_slope": 5.76,
+        "elevation_std": 0.96,
+        "river_distance": 1388.8,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 120,
+      "coordinates": {
+        "longitude": 312238.1867925864,
+        "latitude": 2659366.907160603,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "陳尚庭上尉",
+        "phone": "03-8269732"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3355",
+      "name": "順安農宅示範中心",
+      "county": "花蓮縣",
+      "township": "新城鄉",
+      "address": "草林158號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 15.45,
+        "max_slope": 7.74,
+        "elevation_std": 5.01,
+        "river_distance": 2325.9,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 23,
+      "coordinates": {
+        "longitude": 314700.63829079026,
+        "latitude": 2668149.6379429963,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,土石流,海嘯",
+      "manager": {
+        "name": "黃仲祥",
+        "phone": "8611280"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3378",
+      "name": "禪光育幼院",
+      "county": "花蓮縣",
+      "township": "新城鄉",
+      "address": "仁愛路2巷172號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 16.78,
+        "max_slope": 16.99,
+        "elevation_std": 3.61,
+        "river_distance": 1812.8,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 105,
+      "coordinates": {
+        "longitude": 316038.10228632856,
+        "latitude": 2669097.1984184994,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "許淑媛",
+        "phone": "03-8612555"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3387",
+      "name": "天主教聲遠之家",
+      "county": "花蓮縣",
+      "township": "新城鄉",
+      "address": "博愛路31號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 15.09,
+        "max_slope": 16.99,
+        "elevation_std": 4.02,
+        "river_distance": 1640.1,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 53,
+      "coordinates": {
+        "longitude": 316200.27420434146,
+        "latitude": 2669197.631561205,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "黃佩瑩",
+        "phone": "03-8610075"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3392",
+      "name": "新城社區活動中心",
+      "county": "花蓮縣",
+      "township": "新城鄉",
+      "address": "博愛路66號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 16.82,
+        "max_slope": 16.99,
+        "elevation_std": 4.18,
+        "river_distance": 1509.3,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 23,
+      "coordinates": {
+        "longitude": 316087.33303529467,
+        "latitude": 2669440.7707537445,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "胡國雄",
+        "phone": "8611519"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    },
+    {
+      "shelter_id": "3393",
+      "name": "興田社區活動中心",
+      "county": "花蓮縣",
+      "township": "新城鄉",
+      "address": "新興1街62號",
+      "risk_level": "低風險",
+      "terrain_metrics": {
+        "mean_elevation": 23.47,
+        "max_slope": 17.96,
+        "elevation_std": 4.3,
+        "river_distance": 1540.3,
+        "river_distance_category": "> 1000m"
+      },
+      "capacity": 45,
+      "coordinates": {
+        "longitude": 315578.44801783224,
+        "latitude": 2669582.401919155,
+        "crs": "EPSG:3826"
+      },
+      "disaster_types": "水災,震災,土石流,海嘯",
+      "manager": {
+        "name": "胡國雄",
+        "phone": "8611519"
+      },
+      "facilities": {
+        "indoor": true,
+        "outdoor": true,
+        "suitable_for_vulnerable": true
+      }
+    }
+  ]
+}
